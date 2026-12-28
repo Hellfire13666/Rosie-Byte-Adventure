@@ -1,6 +1,44 @@
-# 🌹 Rosie + Byte · The Kingdom That Curiosity Built
+# 👑🌹 ROSIE + BYTE
+### THE KINGDOM THAT CURIOSITY BUILT
+
+💜 A GLITCHBYTE LABS illustrated adventure
+
+Deep inside a neon digital kingdom, Rosie and Byte turn curiosity into creation. Every terminal, forgotten file, recovered treasure and new discovery becomes another page in their adventure.
 
 A ten-episode illustrated GlitchByte Labs adventure. Rosie starts with a pink terminal, builds a digital kingdom, then spends five days figuring out where she saved it.
+
+## 🦋 The Learning Journey
+
+| Symbol | Discovery |
+|---|---|
+| 🐧 | Linux and terminal exploration |
+| 🐍 | Python programming |
+| 🎨 | Digital artwork and creative design |
+| 🌐 | HTML and interactive storytelling |
+| 🧩 | Problem-solving and experimentation |
+| 💎 | File recovery and digital preservation |
+| 📚 | Documentation and public studies |
+| 🔐 | Privacy and responsible technology |
+| 🐙 | GitHub and source-code preservation |
+| 👑 | Building the GLITCHBYTE kingdom |
+
+## 📖 Inside the Adventure
+
+- ✨ Ten illustrated episodes
+- 🌹 Rosie and Byte's digital journey
+- 📓 Learning notebooks
+- 💻 Technology and creative discoveries
+- 📦 Portable offline storybook
+
+## 💜 Explore the Kingdom
+
+[📥 Download the complete repository](https://github.com/Hellfire13666/Rosie-Byte-Adventure/archive/refs/heads/main.zip)
+
+[📚 Explore the source code](https://github.com/Hellfire13666/Rosie-Byte-Adventure)
+
+*Built with curiosity. Preserved with purpose. Shared for learning.*
+
+---
 
 ## 💜 Save the storybook and read offline
 
