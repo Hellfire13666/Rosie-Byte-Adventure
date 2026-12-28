@@ -30,6 +30,13 @@ A ten-episode illustrated GlitchByte Labs adventure. Rosie starts with a pink te
 - 💻 Technology and creative discoveries
 - 📦 Portable offline storybook
 
+## 🎨 Original Adventure Artwork
+
+<table>
+<tr><td align="center" width="50%"><img src="./Rosie%20and%20Byte%E2%80%99s%20Neon%20Kingdom-6.png" alt="👑 The Neon Kingdom" width="100%"><br><strong>👑 The Neon Kingdom</strong></td><td align="center" width="50%"><img src="./Rosie%20and%20Byte_%20The%20hybrid%20lab-7.png" alt="⚙️ The Hybrid Lab" width="100%"><br><strong>⚙️ The Hybrid Lab</strong></td></tr>
+<tr><td align="center" width="50%"><img src="./Rosie%E2%80%99s%20Toxic%20Trilogy%20Arcade%20Chaos-8.png" alt="☣️ Toxic Trilogy Arcade Chaos" width="100%"><br><strong>☣️ Toxic Trilogy Arcade Chaos</strong></td><td align="center" width="50%"><img src="./Rosie%20and%20Byte%E2%80%99s%20messy%20file%20treasure%20hunt-10.png" alt="💎 The Great Treasure Hunt" width="100%"><br><strong>💎 The Great Treasure Hunt</strong></td></tr>
+</table>
+
 ## 💜 Explore the Kingdom
 
 [📥 Download the complete repository](https://github.com/Hellfire13666/Rosie-Byte-Adventure/archive/refs/heads/main.zip)
