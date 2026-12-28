@@ -2,9 +2,50 @@
 
 A ten-episode illustrated GlitchByte Labs adventure. Rosie starts with a pink terminal, builds a digital kingdom, then spends five days figuring out where she saved it.
 
-## [Download the storybook · 8.4 MiB](https://github.com/Hellfire13666/Rosie-Byte-Adventure/raw/refs/heads/main/Rosie-Byte-Preview.html)
+## 💜 Save the storybook and read offline
 
-Save **Rosie-Byte-Preview.html**, then open it in Firefox. If GitHub displays the source, use **Download raw file**. All ten illustrations and story notebooks are inside the HTML. You can read offline without a ZIP, an installation or a server.
+All ten episodes, illustrations and notebooks fit in one 8.4 MiB HTML file. Choose **one** way to save it.
+
+### Already looking at a screen full of HTML?
+
+In Firefox, press **Ctrl+S** on the [raw storybook](https://raw.githubusercontent.com/Hellfire13666/Rosie-Byte-Adventure/main/Rosie-Byte-Preview.html). Save it in Downloads as **Rosie-Byte-Preview.html**. If Firefox adds `.txt`, remove that ending. Press **Ctrl+O** and select the saved HTML file to read it.
+
+### 🐧 Linux · Download the full repository
+
+Paste this block into a terminal once. It uses Git to save the storybook and README together, then opens the book in Firefox.
+
+```bash
+mkdir -p "$HOME/Downloads" &&
+cd "$HOME/Downloads" &&
+git clone https://github.com/Hellfire13666/Rosie-Byte-Adventure.git &&
+cd Rosie-Byte-Adventure &&
+firefox "$PWD/Rosie-Byte-Preview.html"
+```
+
+**Coming back later?** If you already cloned the repo into Downloads, use this single line.
+
+```bash
+firefox "$HOME/Downloads/Rosie-Byte-Adventure/Rosie-Byte-Preview.html"
+```
+
+### 🌹 Linux · Save only the HTML
+
+If you prefer a single file, this uses wget and keeps an existing copy with the same name.
+
+```bash
+mkdir -p "$HOME/Downloads" &&
+cd "$HOME/Downloads" &&
+wget -nc "https://raw.githubusercontent.com/Hellfire13666/Rosie-Byte-Adventure/main/Rosie-Byte-Preview.html" &&
+firefox "$PWD/Rosie-Byte-Preview.html"
+```
+
+To reopen the single-file edition later, use
+
+```bash
+firefox "$HOME/Downloads/Rosie-Byte-Preview.html"
+```
+
+## Reading the story
 
 Choose an episode number or use the arrow keys. Select **Open art page** to enlarge a picture, **Save WebP** to keep it, or **Esc** to return to the story. **Open the episode notebook** reveals the projects behind each joke.
 
